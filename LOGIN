@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <style>
+    
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background:  linear-gradient(90deg, #395886, #638ecb, #8aaee0, #b1c9ef, #d5deef);
+  color: rgb(40, 40, 40);
+  text-align: center;
+}
+
+header {
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 50px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  background-color: rgb(40, 40, 40);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+
+nav ul li a:hover
+ {
+  background-color:  rgb(115, 115, 115);
+}
+
+main {
+  padding: 40px 50px;
+}
+
+.content {
+  background: #b1c9ef ;
+  padding: 80px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 80%;
+  margin-left:60px;
+  margin-top: 20px;
+}
+
+.content h1 {
+  color:rgb(40, 40, 40);
+  margin-bottom: 10px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+.about-section {
+  text-align: left;
+}
+
+.about-box p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.credits {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 2px solid #1a73e8;
+}
+
+.credits h3 {
+  color: #1a73e8;
+  margin-bottom: 5px;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">ABOUT</div>
+    <nav>
+      <ul>
+        <li><a href="student-dashboard.html">Home</a></li>
+        <li><a href="student-announcement.html">Announcement</a></li>
+        <li><a href="student-grades.html">Grades</a></li>
+        <li><a href="student-about.html">About</a></li>
+        <li><a href="student-contact.html">Contact</a></li>
+        <li><a href="student-help.html">Help</a></li>
+        <li><a href="student-logout.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <main>
+    <section class="content about-section">
+      <h1>About the Student Management System</h1>
+
+      <div class="about-box">
+        <p>
+          The <strong>Student Management System (SMS)</strong> is a simple web-based project designed to help teachers and students manage important academic tasks easily. This system allows teachers to record attendance, input grades, post announcements, and manage student activities all in one place.
+        </p>
+
+        <p>
+          Students can also access their dashboards to check announcements, see their grades, view attendance, and stay updated with school activities.
+        </p>
+
+        <p>
+          This website was developed as a school project to demonstrate the use of <strong>HTML and CSS</strong> in creating a functional and responsive system layout without using databases or complex scripts.
+        </p>
+
+        <div class="credits">
+          <h3>Developed By:</h3>
+          <p><strong>TEAM BEMBANG</strong></p>
+          <p><em>October 2025</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
